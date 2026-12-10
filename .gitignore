@@ -1,0 +1,13 @@
+# Dependencias y builds
+node_modules/
+dist/
+
+# Variables de entorno reales (nunca subir credenciales ni URLs privadas)
+.env
+.env.local
+.env.*.local
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
